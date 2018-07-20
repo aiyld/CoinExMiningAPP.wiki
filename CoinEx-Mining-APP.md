@@ -1,6 +1,4 @@
 
-# CoinEx Mining APP
-
 A Web APP for CoinEx mining. Beaty UI, easy to operate. What you need is only a browser...
 
 ## Instructions
